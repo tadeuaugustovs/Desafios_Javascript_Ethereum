@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Verificador de Palíndromos</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="card">
+        <header class="header">
+          <h1>Verificador de Palíndromos</h1>
+          <p class="subtitle">
+            Digite uma palavra ou frase. O verificador ignora acentos, espaços,
+            pontuação e diferença de maiúsculas/minúsculas.
+          </p>
+        </header>
+
+        <div class="controls">
+          <label for="text-input" class="visually-hidden">Texto para verificar</label>
+          <input id="text-input" type="text" placeholder="Digite aqui..." />
+          <button id="check-btn" type="button" aria-label="Verificar palíndromo">Verificar</button>
+        </div>
+
+        <p id="result" aria-live="polite" class="result"></p>
+
+        <footer class="hint">
+          <small>Interface em português; mensagens em inglês para compatibilidade com os testes.</small>
+        </footer>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
